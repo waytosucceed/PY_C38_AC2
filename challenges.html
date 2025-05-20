@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<style>
+    main{
+        width: 90%;
+        /* grid-template-columns: repeat(1, 1fr);
+        display: flex; */
+        /* justify-content: center;
+        align-items: center; */
+
+    }
+</style>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Challenges
+        👉🏽<a href="https://colab.research.google.com/drive/1HPiyNfqd8ajLVeF4mJgyTQlMFCFWuFiy?usp=sharing" target="_blank" class="button">Open Template</a>
+    </p>
+    <main>
+        
+        <section id="activity1">
+            <h2>Challenge: Seconds To Clock Time Converter</h2>
+            <p style="font-size: 1.2rem;">
+                Create a program that converts a given number of seconds into a readable HH:MM:SS format — hours, minutes, and seconds. 
+
+<br><br><B>For example:</B>
+
+<br><b>Input:</b> 3672 seconds
+
+<br><b>Output:</b> 1:01:12
+
+<br><br>Here are the things you need to do:
+
+     <b>Step 1: Take Input</b>         
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Ask the user to input a number of seconds.</li>
+                <li>Store this number in a variable.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>
+                    Step 2: Calculate Hours
+                </b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>
+                    To get the number of hours, divide the total seconds by 3600 (seconds in 1 hour) using floor division (//).
+                </li>
+                <li>
+                    Store the result in a variable called hours.
+                </li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 3: Calculate Remaining Seconds</b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Find the leftover seconds after extracting hours by using the modulus operator (%) with 3600.</li>
+                <li>Store this remainder in a variable called remaining_seconds.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 4: Calculate Minutes</b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Divide remaining_seconds by 60 (seconds in 1 minute) using floor division (//) to get minutes.</li>
+                <li>Store the result in a variable called minutes.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 5: Calculate Final Seconds</b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Find the leftover seconds after extracting minutes by using the modulus operator (%) with 60.</li>
+                <li>Store this remainder in a variable called seconds.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 6: Convert Numbers to Strings</b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Convert hours, minutes, and seconds to strings using the str() function.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 7: Add Leading Zeros (if needed)</b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>
+                    Check if minutes or seconds have only one digit (less than 10).
+                </li>
+                <li>
+                    If yes, add a "0" at the beginning to make it two digits.
+                </li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 8: Combine and Display the Final Time</b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Join hours, minutes, and seconds with colons (":") to create the final time in HH:MM:SS format.</li>
+                <li>Print the result.</li>
+            </ul>
+           
+            
+            
+            <div style="display: flex;">
+                <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+            <img src="./images/Image_27.png" class="answer-img" id="answer-img2" alt="Student selection example" style="width: 70%; display: none;">
+                </div>
+                <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn1">Output</button>
+            <img src="./images/Image_28.png" class="answer-img" id="answer-img1" alt="Student selection example" style="width: 90%; display: none;">
+                </div>
+            </div>
+            
+        </section>
+
+ 
+    </main>
+    
+    
+    
+    
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <br>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // CODE BUTTON
+        const showCodeBtn = document.getElementById('show-answer-btn2');
+        const codeImg = document.getElementById('answer-img2');
+        codeImg.style.display = 'none';
+
+        showCodeBtn.addEventListener('click', function () {
+            if (codeImg.style.display === 'none' || codeImg.style.display === '') {
+                codeImg.style.display = 'block';
+                this.textContent = 'Hide Code';
+            } else {
+                codeImg.style.display = 'none';
+                this.textContent = 'Show Code';
+            }
+        });
+
+        // OUTPUT BUTTON
+        const showOutputBtn = document.getElementById('show-answer-btn1');
+        const outputImg = document.getElementById('answer-img1');
+        outputImg.style.display = 'none';
+
+        showOutputBtn.addEventListener('click', function () {
+            if (outputImg.style.display === 'none' || outputImg.style.display === '') {
+                outputImg.style.display = 'block';
+                this.textContent = 'Hide Output';
+            } else {
+                outputImg.style.display = 'none';
+                this.textContent = 'Output';
+            }
+        });
+    });
+</script>
+
+
+</body>
+</html>
